@@ -12,3 +12,5 @@ Exemple de comanda:<br>
 `curl --user usuari1:passwordusuari1 http://localhost/api/token`
 `{"token":"eyJhbGciOiJIUzUxMiJ9.eyJsb2dpbiI6InJvb3QiLCJwYXNzd29yZCI6ImF0cmFsbHVtLmd1aSJ9.z2FpjbtZej_OJJXjGoRUsxLtGA7mzCT6g8pQb1CeVBAEPLw0TiEVo0rV8hMik_McKVIMytuq_mWFehS75IiJ0A"}`
 
+# GUIES D'ACTUALITZACIÓ
+- [[v0.11.3]]
